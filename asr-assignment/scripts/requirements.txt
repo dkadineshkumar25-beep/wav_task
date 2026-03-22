@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+transformers
+datasets
+torchaudio
+torch
+librosa
+soundfile
+jiwer
+tqdm
+requests
+scikit-learn
+editdistance
+pandas
+numpy
+python-multipart
